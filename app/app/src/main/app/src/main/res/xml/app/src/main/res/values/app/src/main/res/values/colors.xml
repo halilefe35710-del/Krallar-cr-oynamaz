@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hc_bg">#0B1220</color>
+    <color name="hc_panel">#131C2E</color>
+    <color name="hc_stroke">#22304A</color>
+    <color name="hc_accent">#F97316</color>
+    <color name="hc_text">#E6EDF7</color>
+    <color name="hc_muted">#8FA3BF</color>
+    <color name="hc_overlay">#E6101828</color>
+</resources>
