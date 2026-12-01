@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HogCycleSim" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/hc_bg</item>
+        <item name="android:statusBarColor">@color/hc_bg</item>
+        <item name="android:navigationBarColor">@color/hc_bg</item>
+        <item name="android:colorAccent">@color/hc_accent</item>
+        <item name="android:textColorPrimary">@color/hc_text</item>
+    </style>
+</resources>
