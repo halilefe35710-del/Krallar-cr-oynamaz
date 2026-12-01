@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HogCycleSim</string>
+    <string name="accessibility_service_label">HogCycleSim Gesture Service</string>
+    <string name="accessibility_service_description">Performs two-step tap gestures (select a card, then place it on the arena) for the HogCycleSim 2.6 Hog Cycle assistant, and shows the floating Start / Pause / Stop controls.</string>
+</resources>
