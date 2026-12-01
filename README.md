@@ -1,0 +1,2 @@
+# Krallar-cr-oynamaz
+Amsiki
